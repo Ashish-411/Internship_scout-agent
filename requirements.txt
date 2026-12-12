@@ -1,0 +1,14 @@
+# The core AI agent framework
+smolagents
+
+# To connect smolagents to your local Ollama
+litellm
+
+# Required by smolagents for its built-in web search tool
+duckduckgo-search
+
+# For loading environment variables
+python-dotenv
+
+# For making the console output look beautiful and colorful
+rich
